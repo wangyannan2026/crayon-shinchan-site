@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蜡笔小新 - 剧集简介</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
+  <style>
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 100;
+    }
+
+    .modal-overlay[hidden] {
+      display: none;
+    }
+
+    .modal-card {
+      position: relative;
+      width: calc(100% - 40px);
+      max-width: 320px;
+      padding: 28px 24px 24px;
+      background: var(--primary);
+      border: 3px solid var(--accent);
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-card img {
+      display: block;
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 12px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .modal-card p {
+      margin: 0;
+      color: var(--accent);
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 6px;
+      right: 10px;
+      border: none;
+      background: transparent;
+      color: var(--accent);
+      font-size: 1.6rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a class="nav-brand" href="index.html">蜡笔小新</a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="character.html">人物介绍</a></li>
+        <li><a class="active" href="episode.html">剧集简介</a></li>
+        <li><a href="contact.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <img class="sub-banner" src="assets/cover-sub.jpg" alt="蜡笔小新子页面封面" style="display:block; width:100%; max-width:1200px; margin:auto; border-radius:12px;">
+
+  <main>
+    <section class="hero">
+      <h1>剧集简介</h1>
+    </section>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" type="button" data-filter="all">全部</button>
+      <button class="filter-btn" type="button" data-filter="movie">剧场版</button>
+      <button class="filter-btn" type="button" data-filter="tv">TV动画</button>
+    </div>
+
+    <section class="episode-grid">
+      <article class="episode-card reveal-card" data-category="movie" data-pop-img="assets/pop1.jpg" data-pop-text="闪亮亮的故事，本公主来看啦✨">
+        <div class="episode-cover">
+          <img src="assets/movie1.jpg" alt="呼风唤雨！我与宇宙公主" onerror="this.classList.add('broken')">
+        </div>
+        <div class="episode-card-body">
+          <h2>呼风唤雨！我与宇宙公主</h2>
+          <p class="episode-meta"><span class="episode-type">剧场版</span><span class="episode-year">2012年</span></p>
+          <p class="episode-desc">小新一家人被卷入宇宙冒险，小葵在月球般的星球上展开奇妙旅程，野原家共同守护家人与友情。</p>
+          <div class="episode-tags">
+            <span>冒险</span>
+            <span>宇宙</span>
+            <span>亲情</span>
+          </div>
+          <div class="episode-actions">
+            <button class="btn-watch" type="button">立即观看</button>
+            <button class="btn-fav" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card reveal-card" data-category="movie" data-pop-img="assets/pop2.jpg" data-pop-text="我、我会好好看完的……不要吓我呀">
+        <div class="episode-cover">
+          <img src="assets/movie2.jpg" alt="呼风唤雨！B级美食大逃亡" onerror="this.classList.add('broken')">
+        </div>
+        <div class="episode-card-body">
+          <h2>呼风唤雨！B级美食大逃亡</h2>
+          <p class="episode-meta"><span class="episode-type">剧场版</span><span class="episode-year">2013年</span></p>
+          <p class="episode-desc">小新和春日部防卫队为守护平民美味的炒面，和A级美食军团展开搞笑热血的美食大冒险。</p>
+          <div class="episode-tags">
+            <span>搞笑</span>
+            <span>友情</span>
+            <span>美食</span>
+          </div>
+          <div class="episode-actions">
+            <button class="btn-watch" type="button">立即观看</button>
+            <button class="btn-fav" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card reveal-card" data-category="movie" data-pop-img="assets/pop3.jpg" data-pop-text="嗯……慢慢看就好啦。">
+        <div class="episode-cover">
+          <img src="assets/movie3.jpg" alt="爆睡！梦世界大突击" onerror="this.classList.add('broken')">
+        </div>
+        <div class="episode-card-body">
+          <h2>爆睡！梦世界大突击</h2>
+          <p class="episode-meta"><span class="episode-type">剧场版</span><span class="episode-year">2016年</span></p>
+          <p class="episode-desc">大家的梦境被神秘力量卷入混乱，小新进入梦境世界，和伙伴们一同拯救被打乱的睡眠与梦境。</p>
+          <div class="episode-tags">
+            <span>奇幻</span>
+            <span>梦境</span>
+            <span>冒险</span>
+          </div>
+          <div class="episode-actions">
+            <button class="btn-watch" type="button">立即观看</button>
+            <button class="btn-fav" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card reveal-card" data-category="tv" data-pop-img="assets/pop4.jpg" data-pop-text="请安静欣赏，这可是正经的动画作品哦。">
+        <div class="episode-cover">
+          <img src="assets/tv1.jpg" alt="春日部全员日常合集" onerror="this.classList.add('broken')">
+        </div>
+        <div class="episode-card-body">
+          <h2>春日部全员日常合集</h2>
+          <p class="episode-meta"><span class="episode-type">TV动画</span><span class="episode-year">TV正片</span></p>
+          <p class="episode-desc">野原一家、邻居大人们与春日部防卫队在春日部小镇上，发生一段段温馨搞笑的邻里日常故事。</p>
+          <div class="episode-tags">
+            <span>日常</span>
+            <span>家庭</span>
+            <span>群像</span>
+          </div>
+          <div class="episode-actions">
+            <button class="btn-watch" type="button">立即观看</button>
+            <button class="btn-fav" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card reveal-card" data-category="tv" data-pop-img="assets/pop6.jpg" data-pop-text="看完记得陪我玩超真实扮家家酒哦！">
+        <div class="episode-cover">
+          <img src="assets/tv2.jpg" alt="防卫队草地午睡篇" onerror="this.classList.add('broken')">
+        </div>
+        <div class="episode-card-body">
+          <h2>防卫队草地午睡篇</h2>
+          <p class="episode-meta"><span class="episode-type">TV动画</span><span class="episode-year">TV正片</span></p>
+          <p class="episode-desc">小新、风间、妮妮、正男、阿呆和小白在草地上悠闲午睡，充满轻松治愈的幼儿园日常片段。</p>
+          <div class="episode-tags">
+            <span>日常</span>
+            <span>休闲</span>
+            <span>友情</span>
+          </div>
+          <div class="episode-actions">
+            <button class="btn-watch" type="button">立即观看</button>
+            <button class="btn-fav" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="episode-card reveal-card" data-category="tv" data-pop-img="assets/pop5.jpg" data-pop-text="嘿嘿嘿，快来看我的搞笑故事呀～">
+        <div class="episode-cover">
+          <img src="assets/tv3.jpg" alt="野原一家电车出行篇" onerror="this.classList.add('broken')">
+        </div>
+        <div class="episode-card-body">
+          <h2>野原一家电车出行篇</h2>
+          <p class="episode-meta"><span class="episode-type">TV动画</span><span class="episode-year">TV正片</span></p>
+          <p class="episode-desc">小新、广志、美伢和小葵一起乘坐电车出行，一家人贴着车窗好奇张望，发生轻松搞笑的家庭日常。</p>
+          <div class="episode-tags">
+            <span>日常</span>
+            <span>家庭</span>
+            <span>出行</span>
+          </div>
+          <div class="episode-actions">
+            <button class="btn-watch" type="button">立即观看</button>
+            <button class="btn-fav" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>蜡笔小新主题静态网页 | 前端课程作业</p>
+  </footer>
+
+  <div class="cookie-layer" id="cookieLayer"></div>
+  <div class="pet-box" id="petBox">
+    <div class="pet-tip" id="petTip">
+      <p class="pet-line">美伢登场！偷懒可不行，赶紧来看剧集！</p>
+      <p class="pet-desc">这里收录剧场版和TV动画的剧集卡片，记得收藏喜欢的内容。</p>
+      <div class="pet-nav">
+        <a href="index.html">首页</a>
+        <a href="character.html">人物</a>
+        <a href="episode.html">剧集</a>
+        <a href="contact.html">关于本站</a>
+      </div>
+    </div>
+    <img src="assets/pet-misae.jpg" alt="页面小灵宠" class="pet-img">
+  </div>
+
+  <div class="modal-overlay" id="watch-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="watch-modal-text">
+      <button class="modal-close" type="button" aria-label="关闭弹窗">×</button>
+      <img id="watch-modal-img" src="assets/pop1.jpg" alt="蜡笔小新">
+      <p id="watch-modal-text">闪亮亮的故事，本公主来看啦✨</p>
+    </div>
+  </div>
+</body>
+</html>
