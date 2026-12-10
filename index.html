@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蜡笔小新 - 动画介绍网站</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
+  <style>
+    .video-box{
+        margin: 24px auto;
+        text-align: center;
+    }
+    .video-box video{
+        border-radius: 16px;
+        box-shadow: 0 2px 10px #f7d298;
+        max-width: 90%;
+    }
+    .video-box {
+        margin: 24px auto;
+        text-align: center;
+        position: relative;
+    }
+    .cover-img {
+        width: 850px;
+        max-width: 90%;
+        border-radius: 16px;
+        box-shadow: 0 2px 10px #f7d298;
+        display: block;
+        margin: 0 auto;
+    }
+    .play-btn {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 140px;
+        height: 140px;
+        cursor: pointer;
+        z-index: 10;
+        transition: transform 0.2s ease;
+    }
+    .play-btn:hover {
+        transform: translate(-50%, -50%) scale(1.1);
+    }
+    #introVideo {
+        width: 850px;
+        max-width: 90%;
+        border-radius: 16px;
+        box-shadow: 0 2px 10px #f7d298;
+        display: none;
+        margin: 0 auto;
+        background-color: #fff8e7;
+    }
+    .video-box {
+        margin: 24px auto;
+        text-align: center;
+        position: relative;
+    }
+    .cover-img {
+        width: 320px;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 8px solid #222222;
+        box-shadow: 0 2px 12px #f7d298;
+        cursor: pointer;
+        transition: transform 0.2s ease;
+    }
+    .cover-img:hover {
+        transform: scale(1.08);
+    }
+    #introVideo {
+        width: 850px;
+        max-width: 90%;
+        border-radius: 16px;
+        box-shadow: 0 2px 10px #f7d298;
+        display: none;
+        margin: 0 auto;
+        background-color: #fff8e7;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a class="nav-brand" href="index.html">蜡笔小新</a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a class="active" href="index.html">首页</a></li>
+        <li><a href="character.html">人物介绍</a></li>
+        <li><a href="episode.html">剧集简介</a></li>
+        <li><a href="contact.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <img class="home-banner" src="assets/cover-home.jpg" alt="蜡笔小新首页封面" style="display:block; width:100%; max-width:1200px; margin:auto; border-radius:12px;">
+
+  <main>
+    <section class="hero">
+      <h1>欢迎来到蜡笔小新动画介绍网站！</h1>
+      <p>《蜡笔小新》是经典日本家庭喜剧动画，讲述5岁男孩野原新之助搞笑的日常生活。</p>
+    </section>
+
+    <div class="video-box">
+      <div class="video-cover" id="videoCover">
+        <img src="assets/cat-xiaoxin.png" alt="视频封面" class="cover-img">
+      </div>
+      <video id="introVideo" controls preload="metadata">
+        <source src="assets/video/intro.mp4" type="video/mp4">
+        你的浏览器不支持视频播放
+      </video>
+    </div>
+
+    <section class="cards">
+      <a class="card" href="character.html">
+        <h2>人物介绍</h2>
+        <p>认识小新、风间、妮妮、正男、阿呆、广志、美伢、小葵、小白。</p>
+      </a>
+      <a class="card" href="episode.html">
+        <h2>剧集简介</h2>
+        <p>浏览蜡笔小新TV日常与剧场版故事。</p>
+      </a>
+      <a class="card" href="contact.html">
+        <h2>关于本站</h2>
+        <p>本网站是蜡笔小新主题前端课程演示网页。</p>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>蜡笔小新主题静态网页 | 前端课程作业</p>
+  </footer>
+
+  <div class="cookie-layer" id="cookieLayer"></div>
+  <div class="pet-box" id="petBox">
+    <div class="pet-tip" id="petTip">
+      <p class="pet-line">汪～我是小白，这里就是咱们的春日部小站！</p>
+      <p class="pet-desc">首页可以看动画简介、精选内容和首页视频。</p>
+      <div class="pet-nav">
+        <a href="index.html">首页</a>
+        <a href="character.html">人物</a>
+        <a href="episode.html">剧集</a>
+        <a href="contact.html">关于本站</a>
+      </div>
+    </div>
+    <img src="assets/pet-white.jpg" alt="页面小灵宠" class="pet-img">
+  </div>
+</body>
+</html>

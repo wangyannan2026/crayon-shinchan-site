@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蜡笔小新 - 人物介绍</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav">
+      <a class="nav-brand" href="index.html">蜡笔小新</a>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a class="active" href="character.html">人物介绍</a></li>
+        <li><a href="episode.html">剧集简介</a></li>
+        <li><a href="contact.html">关于本站</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <img class="sub-banner" src="assets/cover-sub.jpg" alt="蜡笔小新子页面封面" style="display:block; width:100%; max-width:1200px; margin:auto; border-radius:12px;">
+
+  <main>
+    <section class="hero">
+      <h1>人物介绍</h1>
+    </section>
+
+    <section class="character-grid">
+      <article class="character-card reveal-card" data-name="野原新之助" data-desc="喜欢漂亮大姐姐、巧克力饼干，经常捣蛋" data-line="小新：动感超人！哇哈哈哈！">
+        <img src="assets/shinchan.jpg" alt="野原新之助（小新）">
+        <h3>野原新之助（小新）</h3>
+        <p>主角，5岁幼儿园男孩，调皮幽默，喜欢美女和巧克力饼干。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="野原美伢" data-desc="爱砍价、藏私房钱，很爱家人" data-line="美伢：不许乱买零食！">
+        <img src="assets/misae.jpg" alt="野原美伢">
+        <h3>野原美伢</h3>
+        <p>小新妈妈，性格有点暴躁，勤俭持家，爱逛街。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="野原广志" data-desc="脚很臭，喜欢啤酒，有点怕老婆" data-line="广志：辛苦上班，就想喝啤酒～">
+        <img src="assets/hiroshi.jpg" alt="野原广志">
+        <h3>野原广志</h3>
+        <p>小新爸爸，普通上班族，脚很臭，努力工作养家。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="小白" data-desc="聪明可爱的小狗，会做棉花糖睡姿" data-line="小白：汪～汪！">
+        <img src="assets/shiro.jpg" alt="小白">
+        <h3>小白</h3>
+        <p>家里小狗，聪明可爱，会做棉花糖睡姿。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="野原向日葵" data-desc="喜欢帅哥和亮晶晶的东西，会抢小新的饼干" data-line="小葵：呀～✨">
+        <img src="assets/himawari.jpg" alt="野原向日葵（小葵）">
+        <h3>野原向日葵（小葵）</h3>
+        <p>小新的妹妹，一岁，喜爱帅哥和闪亮珠宝，活泼调皮。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="风间彻" data-desc="聪明认真的优等生，经常被小新捉弄" data-line="风间：小新，你又乱来了！">
+        <img src="assets/kazama.jpg" alt="风间彻">
+        <h3>风间彻</h3>
+        <p>小新同学，聪明优等生，经常被小新捉弄。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="樱田妮妮" data-desc="性格强势，喜欢玩超真实扮家家酒" data-line="妮妮：来玩超真实扮家家酒！">
+        <img src="assets/nini.jpg" alt="樱田妮妮">
+        <h3>樱田妮妮</h3>
+        <p>同学，性格强势，喜欢玩超真实扮家家酒。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="佐藤正男" data-desc="性格胆小爱哭，心思细腻" data-line="正男：呜呜……好可怕……">
+        <img src="assets/masao.jpg" alt="佐藤正男">
+        <h3>佐藤正男</h3>
+        <p>同学，性格胆小爱哭。</p>
+      </article>
+      <article class="character-card reveal-card" data-name="阿呆" data-desc="安静寡言，喜欢收集各种各样的石头" data-line="阿呆：嗯……这块石头很特别。">
+        <img src="assets/bochan.jpg" alt="阿呆">
+        <h3>阿呆</h3>
+        <p>同学，喜欢收集各种各样的石头。</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>蜡笔小新主题静态网页 | 前端课程作业</p>
+  </footer>
+
+  <div class="cookie-layer" id="cookieLayer"></div>
+  <div class="modal-char" id="charModal">
+    <div class="modal-box">
+      <span class="close-btn">×</span>
+      <h3 id="modalName"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <p class="modal-line" id="modalLine"></p>
+    </div>
+  </div>
+  <div class="pet-box" id="petBox">
+    <div class="pet-tip" id="petTip">
+      <p class="pet-line">我是广志，野原一家的顶梁柱！</p>
+      <p class="pet-desc">这里介绍野原一家和春日部防卫队的主要角色。</p>
+      <div class="pet-nav">
+        <a href="index.html">首页</a>
+        <a href="character.html">人物</a>
+        <a href="episode.html">剧集</a>
+        <a href="contact.html">关于本站</a>
+      </div>
+    </div>
+    <img src="assets/pet-kuzuo.jpg" alt="页面小灵宠" class="pet-img">
+  </div>
+</body>
+</html>
